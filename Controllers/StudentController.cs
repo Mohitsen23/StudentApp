@@ -3,6 +3,7 @@ using MVCPractice.Models;
 
 namespace MVCPractice.Controllers
 {
+    // Student Controller 
     public class StudentController : Controller
     {
         public ApplicationDBContext _Context;
