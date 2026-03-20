@@ -1,0 +1,14 @@
+﻿@model List<Student>
+
+ <h2>Student List</h2>
+
+ <table>
+    @foreach (var s in Model)
+    {
+        <tr>
+            <td>@s.Name</td>
+            <td>@s.Age</td>
+            <td>@s.Email</td>
+        </tr>
+    }
+</table>
