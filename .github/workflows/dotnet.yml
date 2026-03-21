@@ -9,7 +9,7 @@ on:
       - master
 
 jobs:
-  build:
+  build-and-deploy:
     runs-on: ubuntu-latest
 
     steps:
@@ -29,3 +29,10 @@ jobs:
 
     - name: Publish
       run: dotnet publish -c Release -o ./publish
+
+    - name: StudentApp
+      uses: azure/webapps-deploy@v2
+      with:
+        app-name: StudentPracticeApp
+        publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+        package: ./publish
