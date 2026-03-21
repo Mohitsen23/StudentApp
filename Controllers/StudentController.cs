@@ -17,9 +17,9 @@ namespace MVCPractice.Controllers
             var students = new List<Student>
             {
                 new Student { Id = 1, Name = "Mohit", Age = 22, Email = "mohit@example.com" },
-                new Student { Id = 2, Name = "Rahul", Age = 24, Email = "rahul@example.com" },
-                new Student { Id = 3, Name = "Sneha", Age = 21, Email = "sneha@example.com" },
-                new Student { Id = 4, Name = "Priya", Age = 23, Email = "priya@example.com" }
+                new Student { Id = 2, Name = "Pooja", Age = 24, Email = "ppoja@example.com" },
+                new Student { Id = 3, Name = "Manish", Age = 21, Email = "manish@example.com" },
+                new Student { Id = 4, Name = "Rahul", Age = 23, Email = "rahul@example.com" }
             };
 
             return View(students); 
