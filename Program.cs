@@ -26,7 +26,7 @@ app.UseHttpsRedirection();
 app.UseStaticFiles();
 
 app.UseRouting();
-
+//Authorization
 app.UseAuthorization();
 
 app.MapControllerRoute(
